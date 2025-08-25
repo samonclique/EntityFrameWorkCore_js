@@ -1,5 +1,5 @@
-# EntityFrameWorkCore_js
-A comprehensive guide on learning entity framework core in Javascript
+# EntityCoreFrameWork_js
+A comprehensive guide on learning entity core framework in Javascript
 # EntityCore Framework
 
 A lightweight, powerful entity management framework for modern applications that provides intuitive data modeling, relationship management, and query capabilities.
